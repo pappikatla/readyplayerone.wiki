@@ -1,0 +1,3 @@
+Welcome to the readyplayerone wiki!
+
+Why can't this just be our website...
